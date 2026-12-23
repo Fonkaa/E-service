@@ -1,8 +1,15 @@
+const API_BASE_URL = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '');
 let csrfToken = null;
+
+function resolveUrl(path) {
+  if (/^https?:\/\//i.test(path)) return path;
+  const normalizedPath = path.startsWith('/') ? path : `/${path}`;
+  return `${API_BASE_URL}${normalizedPath}`;
+}
 
 async function ensureCsrf() {
   if (csrfToken) return csrfToken;
-  const res = await fetch('/api/csrf', { credentials: 'include' });
+  const res = await fetch(resolveUrl('/api/csrf'), { credentials: 'include' });
   if (!res.ok) throw new Error('Failed to obtain CSRF token');
   const data = await res.json();
   csrfToken = data.csrfToken;
@@ -26,7 +33,7 @@ export async function api(path, options = {}) {
     headers.set('X-CSRF-Token', token);
   }
 
-  const res = await fetch(path, {
+  const res = await fetch(resolveUrl(path), {
     ...options,
     method,
     headers,
