@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://e-service-lwhu.onrender.com/api/:path*"
+    }
+  ]
+}
