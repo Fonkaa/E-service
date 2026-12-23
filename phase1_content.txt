@@ -1,0 +1,563 @@
+[0] STYLE='Normal' | 
+[1] STYLE='Normal' | ADAMA SCIENCE AND TECHNOLOGY UNIVERSITY
+[2] STYLE='Normal' | Department of Software Engineering
+[3] STYLE='Normal' | Course: Introduction to Systems Engineering
+[4] STYLE='Normal' | PHASE 1 REPORT
+[5] STYLE='Normal' | Problem Definition and Stakeholder Analysis
+[6] STYLE='Normal' | Design of a Centralized E-Government Service Platform for Adama City, Ethiopia
+[7] STYLE='Normal' | Prepared by:
+[8] STYLE='Normal' | Instructor: [Name of instructor to be added]
+[9] STYLE='Normal' | Date: December 2026
+[10] STYLE='Normal' | Document status: Draft 2.0, submitted for review and approval
+[11] STYLE='Normal' | 
+[12] STYLE='Normal' | Table of Contents
+[13] STYLE='Normal' | 1. Introduction	1
+[14] STYLE='Normal' | 1.1 Background	1
+[15] STYLE='Normal' | 1.2 Project Context	1
+[16] STYLE='Normal' | 1.3 Approved Decisions	1
+[17] STYLE='Normal' | 1.4 Report Conventions	2
+[18] STYLE='Normal' | 2. Problem Definition	2
+[19] STYLE='Normal' | 2.1 Approach to Defining the Problem	2
+[20] STYLE='Normal' | 2.2 Problem Statement	2
+[21] STYLE='Normal' | 2.3 Problem Areas	3
+[22] STYLE='Normal' | 2.4 Root-Cause View	3
+[23] STYLE='Normal' | 2.5 Desired Situation	4
+[24] STYLE='Normal' | 3. Project Purpose	4
+[25] STYLE='Normal' | 4. Objectives	4
+[26] STYLE='Normal' | 4.1 General Objective	4
+[27] STYLE='Normal' | 4.2 Specific Objectives	4
+[28] STYLE='Normal' | 5. Stakeholder Identification and Analysis	5
+[29] STYLE='Normal' | 5.1 Definition and Method	5
+[30] STYLE='Normal' | 5.2 Stakeholder Identification	5
+[31] STYLE='Normal' | 5.3 Stakeholder Analysis	6
+[32] STYLE='Normal' | 5.4 Influence and Interest Grid	7
+[33] STYLE='Normal' | 5.5 Stakeholder Concerns and Risks	7
+[34] STYLE='Normal' | 6. Proposed Stakeholder Validation Plan	8
+[35] STYLE='Normal' | 6.1 Purpose	8
+[36] STYLE='Normal' | 6.2 Proposed Participant Groups and Methods	8
+[37] STYLE='Normal' | 6.3 Sample Questions	9
+[38] STYLE='Normal' | 6.4 Ethical and Practical Considerations	9
+[39] STYLE='Normal' | 6.5 Proposed Procedure and Status	9
+[40] STYLE='Normal' | 7. Stakeholder Needs	10
+[41] STYLE='Normal' | 7.1 Citizens, Business Owners, and Job Seekers	10
+[42] STYLE='Normal' | 7.2 Government Officers and Department Heads	10
+[43] STYLE='Normal' | 7.3 System Administrators, IT Support, and Finance or Revenue Office	11
+[44] STYLE='Normal' | 7.4 City Administration Management	11
+[45] STYLE='Normal' | 7.5 Preliminary Prioritization	11
+[46] STYLE='Normal' | 8. Concept of Operations (High-Level)	12
+[47] STYLE='Normal' | 8.1 Purpose of this ConOps	12
+[48] STYLE='Normal' | 8.2 Operational Overview	12
+[49] STYLE='Normal' | 8.3 Use by Citizens, Business Owners, and Job Seekers	12
+[50] STYLE='Normal' | 8.4 Use by Government Officers and Department Heads	13
+[51] STYLE='Normal' | 8.5 Use by System Administrators	13
+[52] STYLE='Normal' | 8.6 Shared Features	13
+[53] STYLE='Normal' | 8.7 Proposed First Prototype Services	13
+[54] STYLE='Normal' | 8.8 Operational Environment and Limits	14
+[55] STYLE='Normal' | 9. System Scope and Boundaries	14
+[56] STYLE='Normal' | 9.1 System of Interest	14
+[57] STYLE='Normal' | 9.2 In Scope	14
+[58] STYLE='Normal' | 9.3 Out of Scope (for the prototype)	15
+[59] STYLE='Normal' | 9.4 System Boundary and External Interfaces	15
+[60] STYLE='Normal' | 9.5 Data Used in the Prototype	15
+[61] STYLE='Normal' | 10. Assumptions and Items to Verify	16
+[62] STYLE='Normal' | 10.1 Assumptions	16
+[63] STYLE='Normal' | 10.2 Items Requiring Verification	16
+[64] STYLE='Normal' | 11. Constraints and Risks	17
+[65] STYLE='Normal' | 11.1 Project Constraints	17
+[66] STYLE='Normal' | 11.2 System Constraints (High-Level)	17
+[67] STYLE='Normal' | 11.3 Preliminary Risks	18
+[68] STYLE='Normal' | 12. Summary and Link to the Next Phase	18
+[69] STYLE='Normal' | References	18
+[70] STYLE='Normal' | Page numbers refer to the current layout. Update them if the report is edited.
+[71] STYLE='Normal' | 
+[72] STYLE='Heading 1' | 1. Introduction
+[73] STYLE='Heading 2' | 1.1 Background
+[74] STYLE='Normal' | Governments in many countries are moving public services from paper-based, counter-based processes to online systems. This is commonly called electronic government (e-government). The general aim is to make services easier to reach, faster to process, more transparent, and less dependent on repeated physical visits.
+[75] STYLE='Normal' | The city of Adama already has an E-Service Platform [6]. In this project that platform is used only as a reference for understanding which government services exist and what information they typically require. This project does not copy or redesign it. Its purpose is to design a new, centralized, modular platform from a systems engineering perspective and to build a working prototype.
+[76] STYLE='Normal' | The proposed platform brings services from four areas into one web application:
+[77] STYLE='List Paragraph' | Business Registration and Licensing.
+[78] STYLE='List Paragraph' | Land and Property Services.
+[79] STYLE='List Paragraph' | Employment and Job Seeker Services.
+[80] STYLE='List Paragraph' | Document and Certificate Services.
+[81] STYLE='Normal' | It also provides shared services for all modules: user authentication, application management, document management, notifications, payment processing, and a basic tax inquiry and simulated tax payment feature.
+[82] STYLE='Heading 2' | 1.2 Project Context
+[83] STYLE='Normal' | This work is a project of the course Introduction to Systems Engineering in the Department of Software Engineering, Adama Science and Technology University. It follows the mandatory Systems Engineering life cycle framework of the course guidelines [5], which is consistent with the general life cycle approach of ISO/IEC/IEEE 15288 [1] and the INCOSE Systems Engineering Handbook [4]. This report covers Phase 1: Problem Definition and Stakeholder Analysis. Its results are the foundation for the later phases: Requirements Engineering, Conceptual Design, Preliminary Design, Detailed Design and Development, and Implementation of a sample prototype.
+[84] STYLE='Heading 2' | 1.3 Approved Decisions
+[85] STYLE='Normal' | The project team approved the following decisions after reviewing the preliminary development specification and the first draft of this report. They shape the scope of this report.
+[86] STYLE='Normal' | Table 1. Approved project decisions
+[87] STYLE='Normal' | 
+[88] STYLE='Heading 2' | 1.4 Report Conventions
+[89] STYLE='Normal' | This report does not state official statistics, government procedures, fees, or legal requirements. Where such information would normally be needed, the report uses one of the following labels:
+[90] STYLE='List Paragraph' | [A-n] is an assumption made by the project team. It must be confirmed or corrected.
+[91] STYLE='List Paragraph' | [V-n] is an item requiring verification with an official source, the instructor, or stakeholders.
+[92] STYLE='List Paragraph' | Proposed marks an item that the project team suggests but that has not been confirmed or carried out.
+[93] STYLE='List Paragraph' | Sample values and sample data used in the prototype are not official values.
+[94] STYLE='Heading 1' | 2. Problem Definition
+[95] STYLE='Heading 2' | 2.1 Approach to Defining the Problem
+[96] STYLE='Normal' | A problem statement in systems engineering describes the current situation, the gap between that situation and the desired one, and who is affected. Because no verified statistics or official process data are available to this report, the problem is described in qualitative terms, based on commonly recognized challenges of traditional or partially digital public service delivery. These challenges are treated as hypotheses to be validated through the proposed stakeholder validation plan in Section 6, observation of the existing platform, and review of official documents. [V-1]
+[97] STYLE='Heading 2' | 2.2 Problem Statement
+[98] STYLE='Normal' | Citizens and business owners who need services from the city administration, such as registering a business, obtaining or renewing a license, handling land and property matters, registering as a job seeker, or requesting certificates, may need to deal with different offices, procedures, and forms for each service. Where services are available online, they may be presented in separate or loosely connected systems. This can make it difficult for users to find the right service, know which documents are required, submit them correctly, pay fees, and follow the progress of an application.
+[99] STYLE='Normal' | On the government side, officers may need to review applications, check supporting documents, request corrections, and record decisions. Without a consistent and centralized workflow, this work can become repetitive and hard to monitor. Administrators and managers may also lack a single place to see the status and volume of service requests.
+[100] STYLE='Normal' | There is therefore a need for one centralized, secure, and easy-to-use web platform that gives citizens and businesses a consistent way to request and track government services, and gives officers and administrators a consistent way to process, manage, and monitor those services.
+[101] STYLE='Heading 2' | 2.3 Problem Areas
+[102] STYLE='Normal' | The table below lists problem areas that this project will address. Each is a hypothesis to be validated. [V-1]
+[103] STYLE='Normal' | Table 2. Possible problem areas (hypotheses)
+[104] STYLE='Normal' | 
+[105] STYLE='Heading 2' | 2.4 Root-Cause View
+[106] STYLE='Normal' | The problem areas can be grouped into four broad causes. They are a working analysis, not established facts.
+[107] STYLE='List Paragraph' | Fragmentation: services are delivered through separate processes or systems.
+[108] STYLE='List Paragraph' | Limited standardization: workflows, statuses, and forms are not uniform across services.
+[109] STYLE='List Paragraph' | Limited visibility: applicants and managers cannot easily see progress or workload.
+[110] STYLE='List Paragraph' | Heavy manual effort: checking, recording, and communicating are largely manual.
+[111] STYLE='Normal' | The proposed platform responds to these causes with one shared application workflow, one shared document and payment service, one notification mechanism, and role-based dashboards for each user group.
+[112] STYLE='Heading 2' | 2.5 Desired Situation
+[113] STYLE='Normal' | Citizens and business owners register once, find the service they need, submit an application with documents from their own device, pay applicable fees in a simulated environment, receive notifications, and track progress. Officers handle applications through a structured dashboard. Administrators manage users and services and can see summary information.
+[114] STYLE='Heading 1' | 3. Project Purpose
+[115] STYLE='Normal' | The purpose of this project is to apply the Systems Engineering process to analyse, design, and prototype a centralized, modular web-based E-Government Service Platform for Adama city. Through a working sample prototype, the project aims to show how services from different government areas can be provided through one platform with common authentication, application management, document management, notification, and payment features.
+[116] STYLE='Normal' | The project also has an academic purpose: to demonstrate a structured systems engineering life cycle, including problem definition, requirements, design, implementation, testing, and evolution planning, on a realistic public-sector problem.
+[117] STYLE='Heading 1' | 4. Objectives
+[118] STYLE='Heading 2' | 4.1 General Objective
+[119] STYLE='Normal' | To design and develop a prototype of a centralized, secure, and user-friendly web-based E-Government Service Platform for Adama city that allows citizens and businesses to request and track government services online, and allows government officers and administrators to process and manage those services efficiently.
+[120] STYLE='Heading 2' | 4.2 Specific Objectives
+[121] STYLE='Normal' | The specific objectives are written so that they can be verified later.
+[122] STYLE='Normal' | Table 3. Specific objectives
+[123] STYLE='Normal' | 
+[124] STYLE='Heading 1' | 5. Stakeholder Identification and Analysis
+[125] STYLE='Heading 2' | 5.1 Definition and Method
+[126] STYLE='Normal' | A stakeholder is any person, group, or organization that is affected by the system, can affect it, or has an interest in its success [4]. In this phase, stakeholders are identified from the project description and general knowledge of how public service platforms operate. Their actual interests must be validated through the activities proposed in Section 6. [V-2]
+[127] STYLE='Heading 2' | 5.2 Stakeholder Identification
+[128] STYLE='Normal' | Primary stakeholders (use the system directly)
+[129] STYLE='List Paragraph' | Citizens (individuals requesting services).
+[130] STYLE='List Paragraph' | Business owners (requesting business-related services).
+[131] STYLE='List Paragraph' | Job seekers (requesting employment-related services).
+[132] STYLE='List Paragraph' | Government officers (process applications).
+[133] STYLE='List Paragraph' | System administrators (manage the platform).
+[134] STYLE='Normal' | Secondary stakeholders (affected by or supporting the system)
+[135] STYLE='List Paragraph' | Department heads or supervisors in each service area.
+[136] STYLE='List Paragraph' | Adama city administration management (policy and oversight).
+[137] STYLE='List Paragraph' | IT and technical support staff of the administration. [A-1]
+[138] STYLE='List Paragraph' | Banks and payment service providers (future real payment integration; simulated in this project).
+[139] STYLE='List Paragraph' | Other government agencies that hold related records, such as land, identity, or tax authorities (future integration; simulated in this project).
+[140] STYLE='Normal' | Other stakeholders
+[141] STYLE='List Paragraph' | The project team and the course instructor.
+[142] STYLE='List Paragraph' | Future developers and maintainers.
+[143] STYLE='List Paragraph' | Regulators or bodies responsible for data protection and e-service rules. [V-3]
+[144] STYLE='Heading 3' | 5.2.1 Proposed Stakeholder Offices
+[145] STYLE='Normal' | In addition to the list above, the following offices are proposed as stakeholder groups. They are working labels based on the four modules and the shared features of the platform. Their official names and responsibilities have not been verified and must be confirmed before they are used as facts in later phases. [A-12] [V-7]
+[146] STYLE='Normal' | Table 4. Proposed stakeholder offices (to be verified)
+[147] STYLE='Normal' | 
+[148] STYLE='Heading 2' | 5.3 Stakeholder Analysis
+[149] STYLE='Normal' | Influence and interest are qualitative estimates (High, Medium, Low) used for planning. They are working assumptions. [A-2]
+[150] STYLE='Normal' | Table 5. Stakeholder analysis (working estimates)
+[151] STYLE='Normal' | 
+[152] STYLE='Heading 2' | 5.4 Influence and Interest Grid
+[153] STYLE='Normal' | Figure 1 groups the stakeholders by their estimated influence and interest. The placement follows the working estimates in the table above and is not based on measured data.
+[154] STYLE='Normal' | 
+[155] STYLE='Normal' | Figure 1. Influence and interest grid of the stakeholders (working estimates)
+[156] STYLE='Heading 2' | 5.5 Stakeholder Concerns and Risks
+[157] STYLE='Normal' | Table 6. Possible stakeholder concerns
+[158] STYLE='Normal' | 
+[159] STYLE='Heading 1' | 6. Proposed Stakeholder Validation Plan
+[160] STYLE='Normal' | Status of this section. The interviews and questionnaires described below are proposed validation activities. None of them has been carried out. Nothing in this report is a result of interviews, questionnaires, or surveys. The findings, if the activities are later carried out, will be recorded separately.
+[161] STYLE='Heading 2' | 6.1 Purpose
+[162] STYLE='Normal' | The plan aims to validate two groups of items: [V-1], the actual problems of current service delivery in Adama, and [V-2], the real needs and priorities of each stakeholder group. It is kept simple and suitable for a student project.
+[163] STYLE='Heading 2' | 6.2 Proposed Participant Groups and Methods
+[164] STYLE='Normal' | Sample sizes are indicative planning assumptions only, not requirements. [A-11]
+[165] STYLE='Normal' | Table 7. Proposed validation activities by participant group
+[166] STYLE='Normal' | 
+[167] STYLE='Heading 2' | 6.3 Sample Questions
+[168] STYLE='Normal' | The questions are examples and will be refined with the instructor before use. They avoid asking for personal identification numbers or confidential records.
+[169] STYLE='Heading 3' | Citizens and business owners
+[170] STYLE='List Paragraph' | Which government services have you needed recently, and how did you request them?
+[171] STYLE='List Paragraph' | What was the most difficult or time-consuming part of the process?
+[172] STYLE='List Paragraph' | How do you currently find out which documents or steps are required?
+[173] STYLE='List Paragraph' | Would you use an online service from home? What device and internet access do you normally have?
+[174] STYLE='List Paragraph' | Which features would be most useful: online submission, status tracking, notifications, online payment?
+[175] STYLE='Heading 3' | Government officers and department heads
+[176] STYLE='List Paragraph' | How do you currently receive, check, and record applications?
+[177] STYLE='List Paragraph' | What are the most common reasons for requesting corrections?
+[178] STYLE='List Paragraph' | What information would you need on a dashboard to do your work?
+[179] STYLE='List Paragraph' | What reports do you need about workload or completed applications?
+[180] STYLE='List Paragraph' | What concerns do you have about working with an online system?
+[181] STYLE='Heading 3' | IT support staff
+[182] STYLE='List Paragraph' | What technical environment and skills are available to operate a web application?
+[183] STYLE='List Paragraph' | What are the main security and data protection concerns?
+[184] STYLE='List Paragraph' | How are data backups and system support usually handled?
+[185] STYLE='Heading 2' | 6.4 Ethical and Practical Considerations
+[186] STYLE='List Paragraph' | Participation is voluntary, and participants are informed of the purpose of the study.
+[187] STYLE='List Paragraph' | Responses are anonymous, and no identification numbers or confidential records are collected.
+[188] STYLE='List Paragraph' | Permission from the instructor and the relevant offices is needed before contacting staff. [V-9]
+[189] STYLE='List Paragraph' | Where access is not granted, the team will use the instructor's guidance, public information, and observation of the existing platform instead, and will state this limitation in the report.
+[190] STYLE='Heading 2' | 6.5 Proposed Procedure and Status
+[191] STYLE='List Paragraph' | Prepare the questionnaire and interview guide and review them with the instructor.
+[192] STYLE='List Paragraph' | Obtain permission and arrange participants. [V-9]
+[193] STYLE='List Paragraph' | Pilot the instruments with a small number of people.
+[194] STYLE='List Paragraph' | Carry out the activities and record responses without personal identifiers.
+[195] STYLE='List Paragraph' | Analyse the responses and update the needs and the status of V-1 and V-2.
+[196] STYLE='Normal' | Table 8. Validation status register (current status)
+[197] STYLE='Normal' | 
+[198] STYLE='Heading 1' | 7. Stakeholder Needs
+[199] STYLE='Normal' | Needs are stated at the stakeholder level, in plain language, and are not yet formal requirements. They will be converted into measurable requirements in Phase 2 [2]. All needs are subject to validation. [V-2]
+[200] STYLE='Heading 2' | 7.1 Citizens, Business Owners, and Job Seekers
+[201] STYLE='Normal' | Table 9. Needs of citizens, business owners, and job seekers
+[202] STYLE='Normal' | 
+[203] STYLE='Heading 2' | 7.2 Government Officers and Department Heads
+[204] STYLE='Normal' | Table 10. Needs of officers and department heads
+[205] STYLE='Normal' | 
+[206] STYLE='Heading 2' | 7.3 System Administrators, IT Support, and Finance or Revenue Office
+[207] STYLE='Normal' | Table 11. Needs of administrators, IT support, and finance or revenue staff
+[208] STYLE='Normal' | 
+[209] STYLE='Heading 2' | 7.4 City Administration Management
+[210] STYLE='Normal' | Table 12. Needs of city administration management
+[211] STYLE='Normal' | 
+[212] STYLE='Heading 2' | 7.5 Preliminary Prioritization
+[213] STYLE='Normal' | The MoSCoW method is used as a preliminary guide, to be finalized in Phase 2.
+[214] STYLE='Normal' | Table 13. Preliminary needs prioritization
+[215] STYLE='Normal' | 
+[216] STYLE='Heading 1' | 8. Concept of Operations (High-Level)
+[217] STYLE='Heading 2' | 8.1 Purpose of this ConOps
+[218] STYLE='Normal' | A concept of operations describes the proposed system from the point of view of its users and operators [3]. This section is a simple, high-level ConOps. It explains how citizens, government officers, and administrators are expected to use the platform. Detailed use cases and technical design are left for Phase 2 and the design phases. All process steps are proposed and are not official procedures. [V-4]
+[219] STYLE='Heading 2' | 8.2 Operational Overview
+[220] STYLE='Normal' | The platform is a web application used through a browser. Users sign in with a role-specific account. Citizens submit and follow requests, officers process them, and administrators manage the platform. External systems such as banks, government records, and message services are simulated in the prototype (D3, D6). Figure 2 shows the operational context.
+[221] STYLE='Normal' | 
+[222] STYLE='Normal' | Figure 2. Operational context of the platform (simulated external systems shown dashed)
+[223] STYLE='Heading 2' | 8.3 Use by Citizens, Business Owners, and Job Seekers
+[224] STYLE='List Paragraph' | Register for an account and log in.
+[225] STYLE='List Paragraph' | Browse the service catalog and read the description, required documents, and fee of a service (sample values in the prototype).
+[226] STYLE='List Paragraph' | Fill in the service form, upload documents, and submit.
+[227] STYLE='List Paragraph' | Pay the applicable fee through the simulated payment service.
+[228] STYLE='List Paragraph' | Follow the application status and history, and receive notifications.
+[229] STYLE='List Paragraph' | Correct and resubmit the application if the officer requests a correction.
+[230] STYLE='List Paragraph' | Receive the result, such as an issued document or confirmation, and view or download it.
+[231] STYLE='List Paragraph' | Check tax obligations and make a simulated tax payment through the shared payment feature.
+[232] STYLE='Heading 2' | 8.4 Use by Government Officers and Department Heads
+[233] STYLE='List Paragraph' | Log in to the officer dashboard of the relevant office.
+[234] STYLE='List Paragraph' | See the list of applications assigned to or available for that office.
+[235] STYLE='List Paragraph' | Open an application and review its data, documents, and payment status.
+[236] STYLE='List Paragraph' | Request a correction, approve, or reject the application, recording a reason.
+[237] STYLE='List Paragraph' | Issue the output for approved applications.
+[238] STYLE='List Paragraph' | Department heads additionally reassign applications and view summaries of the workload of their office.
+[239] STYLE='Heading 2' | 8.5 Use by System Administrators
+[240] STYLE='List Paragraph' | Log in to the administrative dashboard.
+[241] STYLE='List Paragraph' | Create and manage user accounts, roles, and offices.
+[242] STYLE='List Paragraph' | Configure services, fees, and required document lists (sample values).
+[243] STYLE='List Paragraph' | Review the audit record and summary statistics.
+[244] STYLE='List Paragraph' | Support routine operation, including backup and recovery (details in later phases).
+[245] STYLE='Heading 2' | 8.6 Shared Features
+[246] STYLE='List Paragraph' | Application management: one common process for all services: submission, review, correction, decision, and tracking.
+[247] STYLE='List Paragraph' | Document management: upload, storage, viewing, and replacement of documents.
+[248] STYLE='List Paragraph' | Notifications: in-app messages when an application changes status. Email is optional or simulated.
+[249] STYLE='List Paragraph' | Payments: a simulated payment service that records transactions and receipts for service fees.
+[250] STYLE='List Paragraph' | Tax inquiry and simulated tax payment: a shared feature (D2) that shows sample tax records to a user and allows a simulated payment. The prototype uses no real tax data and does not implement tax assessment. [A-8]
+[251] STYLE='Heading 2' | 8.7 Proposed First Prototype Services
+[252] STYLE='Normal' | The first prototype will implement one complete service from each module. The selection is proposed and is subject to instructor approval. [A-3] The service descriptions are high-level and use sample values only.
+[253] STYLE='Normal' | Table 14. Proposed first prototype services
+[254] STYLE='Normal' | 
+[255] STYLE='Heading 2' | 8.8 Operational Environment and Limits
+[256] STYLE='List Paragraph' | Users access the platform through a standard web browser on a computer or phone. [A-6]
+[257] STYLE='List Paragraph' | The prototype is demonstrated in a controlled environment with sample data only. [A-4]
+[258] STYLE='List Paragraph' | Support, maintenance, failure reporting (FRACAS), and evolution are described in later phases of the life cycle.
+[259] STYLE='Heading 1' | 9. System Scope and Boundaries
+[260] STYLE='Heading 2' | 9.1 System of Interest
+[261] STYLE='Normal' | The system of interest is the Adama E-Government Service Platform (prototype), a centralized web application built as a modular monolith. It consists of shared services and four service modules.
+[262] STYLE='Heading 2' | 9.2 In Scope
+[263] STYLE='Normal' | Shared services
+[264] STYLE='List Paragraph' | User registration, authentication, and role-based access.
+[265] STYLE='List Paragraph' | Application management (a generic submission, review, correction, decision, and tracking workflow).
+[266] STYLE='List Paragraph' | Document management, including generation of issued documents with a verification reference.
+[267] STYLE='List Paragraph' | Notifications (in-app; email simulated or optional).
+[268] STYLE='List Paragraph' | Simulated payment processing for service fees.
+[269] STYLE='List Paragraph' | Basic tax inquiry and simulated tax payment as a shared feature (D2).
+[270] STYLE='List Paragraph' | Audit log and administrative functions.
+[271] STYLE='Normal' | Service modules
+[272] STYLE='Normal' | Table 15. Modules, full service list, and first prototype services
+[273] STYLE='Normal' | 
+[274] STYLE='Normal' | User groups: citizens and business owners; government officers, including department heads; and system administrators.
+[275] STYLE='Heading 2' | 9.3 Out of Scope (for the prototype)
+[276] STYLE='List Paragraph' | Real payment gateway or banking integration.
+[277] STYLE='List Paragraph' | Real connection to government databases (identity, land, tax, business registers).
+[278] STYLE='List Paragraph' | Legally binding digital signatures or sealing.
+[279] STYLE='List Paragraph' | Native mobile applications and offline operation.
+[280] STYLE='List Paragraph' | Real SMS delivery.
+[281] STYLE='List Paragraph' | A separate, full tax administration module (assessment, objections, penalties).
+[282] STYLE='List Paragraph' | Official legal review or certification of the system.
+[283] STYLE='List Paragraph' | Services other than the first four, which remain part of the planned system and future work.
+[284] STYLE='Heading 2' | 9.4 System Boundary and External Interfaces
+[285] STYLE='Normal' | Table 16. External entities and their treatment
+[286] STYLE='Normal' | 
+[287] STYLE='Heading 2' | 9.5 Data Used in the Prototype
+[288] STYLE='Normal' | All data used for testing and demonstration will be sample or dummy data. No real personal, business, land, or tax records will be used. [A-4]
+[289] STYLE='Heading 1' | 10. Assumptions and Items to Verify
+[290] STYLE='Heading 2' | 10.1 Assumptions
+[291] STYLE='Normal' | The following assumptions are made because official information was not available to this report. Each must be confirmed or corrected.
+[292] STYLE='Normal' | Table 17. Assumptions
+[293] STYLE='Normal' | 
+[294] STYLE='Heading 2' | 10.2 Items Requiring Verification
+[295] STYLE='Normal' | Table 18. Items requiring verification
+[296] STYLE='Normal' | 
+[297] STYLE='Heading 1' | 11. Constraints and Risks
+[298] STYLE='Heading 2' | 11.1 Project Constraints
+[299] STYLE='Normal' | Table 19. Project constraints
+[300] STYLE='Normal' | 
+[301] STYLE='Heading 2' | 11.2 System Constraints (High-Level)
+[302] STYLE='Normal' | Table 20. System constraints
+[303] STYLE='Normal' | 
+[304] STYLE='Heading 2' | 11.3 Preliminary Risks
+[305] STYLE='Normal' | Table 21. Preliminary risks
+[306] STYLE='Normal' | 
+[307] STYLE='Heading 1' | 12. Summary and Link to the Next Phase
+[308] STYLE='Normal' | This report has defined the background, problem, purpose, and objectives of the project, identified its stakeholders (including proposed offices), proposed a plan to validate stakeholder information, described stakeholder needs, outlined a high-level concept of operations, and set out the scope, boundaries, assumptions, and constraints. The approved decisions D1 to D12 have been applied throughout. No validation activity has been carried out yet.
+[309] STYLE='Normal' | The outputs of Phase 1 that will feed Phase 2 (Requirements Engineering) are:
+[310] STYLE='List Paragraph' | The stakeholder list, including proposed offices, and the stakeholder analysis (Section 5).
+[311] STYLE='List Paragraph' | The proposed validation plan and the validation status register (Section 6).
+[312] STYLE='List Paragraph' | The stakeholder needs with preliminary priorities (Section 7).
+[313] STYLE='List Paragraph' | The high-level ConOps and the proposed first prototype services (Section 8).
+[314] STYLE='List Paragraph' | The scope, boundary, and external interfaces (Section 9).
+[315] STYLE='List Paragraph' | The assumptions, items to verify, constraints, and risks (Sections 10 and 11).
+[316] STYLE='Normal' | Phase 2 will not begin until this report has been reviewed and approved.
+[317] STYLE='Heading 1' | References
+[318] STYLE='Normal' | [1]	ISO/IEC/IEEE 15288:2023, Systems and Software Engineering: System Life Cycle Processes. Geneva, Switzerland: ISO/IEC/IEEE, 2023.
+[319] STYLE='Normal' | [2]	ISO/IEC/IEEE 29148:2018, Systems and Software Engineering: Life Cycle Processes: Requirements Engineering. Geneva, Switzerland: ISO/IEC/IEEE, 2018.
+[320] STYLE='Normal' | [3]	IEEE Guide for Information Technology: System Definition: Concept of Operations (ConOps) Document, IEEE Std 1362-1998, 1998.
+[321] STYLE='Normal' | [4]	INCOSE, INCOSE Systems Engineering Handbook: A Guide for System Life Cycle Processes and Activities, 5th ed. Hoboken, NJ, USA: Wiley, 2023.
+[322] STYLE='Normal' | [5]	Adama Science and Technology University, Department of Software Engineering, “Systems Engineering project guidelines,” course document, [year to be confirmed].
+[323] STYLE='Normal' | [6]	“Adama E-Service Platform,” [Online]. Available: [URL to be verified]. [Accessed: date to be recorded].
+[324] STYLE='Normal' | Note: the publication details of references [1] to [4] and the entries [5] and [6] must be checked and completed before final submission.
+
+--- TABLE 0 ---
+  ROW 0: ['No.', 'Student Name', 'ID Number']
+  ROW 1: ['1', 'Baran Abdeta Atomsa', 'UGR/30224/15']
+  ROW 2: ['2', 'Belete Alemu Bezabih', 'UGR/26433/14']
+  ROW 3: ['3', 'Bemnet Abebe Anjejo', 'UGR/34012/16']
+  ROW 4: ['4', 'Bonsa Bedaso Tufa', 'UGR/26103/14']
+  ROW 5: ['5', 'Cherinet Derbie Mamo', 'UGR/34158/16']
+  ROW 6: ['6', 'Dagim Mekonin Ashenafi', 'UGR/30362/15']
+  ROW 7: ['7', 'Elham Seid Ahmed', 'UGR/34286/16']
+  ROW 8: ['8', 'Eyuel Ashenafi Zeleke', 'UGR/34382/16']
+  ROW 9: ['9', 'Feven Korso Edao', 'UGR/34409/16']
+  ROW 10: ['10', 'Firezer Gelan Delansisa', 'UGR/26828/14']
+  ROW 11: ['11', 'Foziya Jemal Abebaw', 'UGR/34468/16']
+  ROW 12: ['12', 'Gemechis Adugna Gemeda', 'UGR/25945/14']
+  ROW 13: ['13', 'Hailegebriel Bekalu Bula', 'UGR/34534/16']
+
+--- TABLE 1 ---
+  ROW 0: ['No.', 'Decision']
+  ROW 1: ['D1', 'Keep the four proposed main modules.']
+  ROW 2: ['D2', 'Include basic tax inquiry and simulated tax payment as a shared payment feature, not as a fifth module.']
+  ROW 3: ['D3', 'Use simulated payments instead of real banking integration.']
+  ROW 4: ['D4', 'Use a modular monolith architecture.']
+  ROW 5: ['D5', 'Implement at least one complete working service from each of the four modules first.']
+  ROW 6: ['D6', 'Keep external government and banking integrations simulated.']
+  ROW 7: ['D7', 'Build a web application for citizens, government officers, and administrators.']
+  ROW 8: ['D8', "Use a standard academic report structure with IEEE citation style, unless the university specifies another style. The format remains open to the instructor's template."]
+  ROW 9: ['D9', 'Include a proposed interview and questionnaire plan to validate items V-1 and V-2. These are planned activities, not completed ones.']
+  ROW 10: ['D10', 'Keep the existing stakeholder list and add proposed offices as stakeholder groups, with official names and responsibilities marked for verification.']
+  ROW 11: ['D11', 'Propose the first prototype services: New Business Registration, Land Information Request, Job Seeker Registration, and Certificate Request.']
+  ROW 12: ['D12', 'Include a simple, high-level Concept of Operations (ConOps) in Phase 1. Detailed use cases and technical design are left for later phases.']
+
+--- TABLE 2 ---
+  ROW 0: ['Area', 'Possible problem', 'Who is affected']
+  ROW 1: ['Access', 'Users may need to visit offices physically for information or submission.', 'Citizens, businesses']
+  ROW 2: ['Information', 'Requirements, fees, and steps may be unclear or scattered.', 'Citizens, businesses']
+  ROW 3: ['Consistency', 'Different services may use different processes and formats.', 'All users']
+  ROW 4: ['Document handling', 'Paper or separately stored documents may be lost, duplicated, or hard to check.', 'Citizens, officers']
+  ROW 5: ['Tracking', 'Applicants may not easily know the status of their application.', 'Citizens, businesses']
+  ROW 6: ['Communication', 'Requests for corrections or decisions may not reach applicants promptly.', 'Citizens, officers']
+  ROW 7: ['Payment', 'Paying fees or taxes may require separate steps or visits.', 'Citizens, businesses']
+  ROW 8: ['Workload', 'Officers may spend time on manual checking and record keeping.', 'Officers']
+  ROW 9: ['Oversight', 'Managers may find it difficult to monitor workload and performance.', 'Administrators, managers']
+  ROW 10: ['Verification', 'It may be difficult to confirm quickly whether an issued document is genuine.', 'Citizens, third parties']
+  ROW 11: ['Security and privacy', 'Personal and business data must be protected.', 'All users']
+
+--- TABLE 3 ---
+  ROW 0: ['ID', 'Specific objective']
+  ROW 1: ['SO-1', 'To identify and analyse the stakeholders of the platform and document their needs, concerns, and expectations.']
+  ROW 2: ['SO-2', 'To define a clear system scope, boundary, assumptions, and constraints for the prototype.']
+  ROW 3: ['SO-3', 'To describe a high-level concept of operations showing how each user group will use the platform.']
+  ROW 4: ['SO-4', 'To specify functional and non-functional requirements in the Requirements Engineering phase.']
+  ROW 5: ['SO-5', 'To design a centralized modular monolith architecture with shared services and four service modules.']
+  ROW 6: ['SO-6', 'To design secure authentication and role-based access for citizens, officers, and administrators.']
+  ROW 7: ['SO-7', 'To design a generic application workflow supporting submission, review, correction, approval, rejection, and tracking.']
+  ROW 8: ['SO-8', 'To design and implement document upload and management, notifications, and simulated payment processing, including basic tax inquiry and simulated tax payment as a shared feature.']
+  ROW 9: ['SO-9', 'To implement at least one complete working service from each module in the first prototype: New Business Registration, Land Information Request, Job Seeker Registration, and Certificate Request (proposed).']
+  ROW 10: ['SO-10', 'To provide an officer dashboard and an administrative dashboard.']
+  ROW 11: ['SO-11', 'To test and evaluate the prototype against the defined requirements.']
+  ROW 12: ['SO-12', 'To plan operation, support, failure reporting (FRACAS), and the future evolution and retirement of the system.']
+
+--- TABLE 4 ---
+  ROW 0: ['Proposed office', 'Assumed relation to the platform', 'Official name', 'Responsibility']
+  ROW 1: ['Business Registration and Licensing Office', 'Assumed to handle business-related requests of Module 1; officers of this office would review those applications.', 'To be verified', 'To be verified']
+  ROW 2: ['Land Administration Office', 'Assumed to handle land and property requests of Module 2.', 'To be verified', 'To be verified']
+  ROW 3: ['Employment and Job Seeker Services Office', 'Assumed to handle job seeker requests of Module 3.', 'To be verified', 'To be verified']
+  ROW 4: ['Document and Certificate Issuing Office', 'Assumed to handle certificate and document requests of Module 4.', 'To be verified', 'To be verified']
+  ROW 5: ['City Administration IT Department or Technical Support Unit', 'Assumed to operate, support, and maintain a deployed platform.', 'To be verified', 'To be verified']
+  ROW 6: ['Finance or Revenue Office', 'Assumed to be relevant to fee collection records and to the tax inquiry and tax payment shared feature.', 'To be verified', 'To be verified']
+
+--- TABLE 5 ---
+  ROW 0: ['Stakeholder', 'Role in relation to the system', 'Interest', 'Influence', 'Engagement approach']
+  ROW 1: ['Citizens', 'Request services, upload documents, pay, track', 'High', 'Medium', 'Questionnaire; usability testing']
+  ROW 2: ['Business owners', 'Request business services, renew licenses', 'High', 'Medium', 'Interview or questionnaire; usability testing']
+  ROW 3: ['Job seekers', 'Register, obtain and renew cards', 'High', 'Low to Medium', 'Questionnaire; usability testing']
+  ROW 4: ['Government officers', 'Review and decide on applications', 'High', 'High', 'Interviews; involve in design review']
+  ROW 5: ['System administrators', 'Manage users, services, settings', 'High', 'High', 'Consult on management and security needs']
+  ROW 6: ['Department heads', 'Oversee workload and decisions', 'High', 'High', 'Interviews on approval and reporting needs']
+  ROW 7: ['Proposed service offices (four)', 'Own the service areas of the four modules', 'High', 'High', 'Verify names and roles; interviews']
+  ROW 8: ['City administration management', 'Policy, approval, oversight', 'Medium', 'High', 'Keep informed; align with official goals']
+  ROW 9: ['IT Department or Technical Support Unit (proposed)', 'Operate and maintain', 'Medium', 'Medium', 'Interview on deployment and support']
+  ROW 10: ['Finance or Revenue Office (proposed)', 'Fees and tax-related records', 'Medium', 'High', 'Verify role; consult on payment and tax inquiry needs']
+  ROW 11: ['Banks and payment providers', 'Would process real payments in future', 'Low', 'Medium', 'Define a simulated interface']
+  ROW 12: ['Other agencies (land, ID, tax)', 'Hold related records', 'Low', 'Medium', 'Define simulated data sources']
+  ROW 13: ['Data protection regulators', 'Set privacy and security rules', 'Medium', 'High', 'Verify applicable rules [V-3]']
+  ROW 14: ['Project team and instructor', 'Design, build, evaluate', 'High', 'High', 'Regular reviews']
+
+--- TABLE 6 ---
+  ROW 0: ['Stakeholder', 'Possible concern']
+  ROW 1: ['Citizens and businesses', 'Difficulty of use, loss of documents, privacy of personal data, trust in online payment.']
+  ROW 2: ['Officers and department heads', 'Extra workload during change, unclear responsibilities, errors in digital records.']
+  ROW 3: ['Administrators and IT support', 'Security, system reliability, user management effort, maintenance.']
+  ROW 4: ['Finance or Revenue Office (proposed)', 'Accuracy of payment and tax-related records, separation between sample and real data.']
+  ROW 5: ['Management', 'Cost, compliance with regulations, accountability.']
+  ROW 6: ['All', 'Unauthorized access to data, system downtime.']
+
+--- TABLE 7 ---
+  ROW 0: ['Group', 'Proposed method', 'Indicative sample', 'Main topics', 'Items validated']
+  ROW 1: ['Citizens', 'Short questionnaire (paper or online)', 'About 20 to 30', 'Difficulties with current services, device and internet access, preferred features', 'V-1, V-2, A-6']
+  ROW 2: ['Business owners', 'Short interview or questionnaire', 'About 5 to 8', 'Business-related service experience, documents, payment, tracking', 'V-1, V-2']
+  ROW 3: ['Government officers', 'Semi-structured interview', 'About 3 to 5 across offices, if access is allowed', 'Review steps, document checking, workload, record keeping', 'V-1, V-2, V-4']
+  ROW 4: ['Department heads', 'Semi-structured interview', 'One per proposed office, if access is allowed', 'Approvals, reporting needs, responsibilities of the office', 'V-2, V-4, V-7']
+  ROW 5: ['IT support staff', 'Short interview', 'About 1 to 2', 'Deployment, support, security, backup, technical capacity', 'V-2, A-1, A-10']
+
+--- TABLE 8 ---
+  ROW 0: ['Item', 'Description', 'Activity', 'Status']
+  ROW 1: ['V-1', 'Actual problems of current service delivery in Adama', 'Questionnaires and interviews (proposed)', 'Not started']
+  ROW 2: ['V-2', 'Real needs and priorities of each stakeholder group', 'Questionnaires and interviews (proposed)', 'Not started']
+
+--- TABLE 9 ---
+  ROW 0: ['ID', 'Need']
+  ROW 1: ['N-C1', 'Create an account and log in securely.']
+  ROW 2: ['N-C2', 'Find services and see clearly what is required (documents, fees, steps).']
+  ROW 3: ['N-C3', 'Submit applications and upload documents online.']
+  ROW 4: ['N-C4', 'Pay applicable fees through a simple process (simulated in the prototype).']
+  ROW 5: ['N-C5', 'Check tax obligations and pay taxes through a simple process (simulated in the prototype).']
+  ROW 6: ['N-C6', 'Track the status of each application and see its history.']
+  ROW 7: ['N-C7', 'Receive notifications about changes, corrections, and decisions.']
+  ROW 8: ['N-C8', 'Correct and resubmit an application when requested.']
+  ROW 9: ['N-C9', 'Receive and download issued documents, certificates, licenses, or cards.']
+  ROW 10: ['N-C10', 'Verify the authenticity of a document issued by the platform.']
+  ROW 11: ['N-C11', 'Use the system easily on a computer or mobile browser.']
+  ROW 12: ['N-C12', 'Be confident that personal data are protected.']
+
+--- TABLE 10 ---
+  ROW 0: ['ID', 'Need']
+  ROW 1: ['N-O1', 'See a list of applications assigned to or available for their office.']
+  ROW 2: ['N-O2', 'View application data and uploaded documents in one place.']
+  ROW 3: ['N-O3', 'Request corrections with a clear message to the applicant.']
+  ROW 4: ['N-O4', 'Approve or reject an application with a recorded reason.']
+  ROW 5: ['N-O5', 'Issue outputs such as certificates, licenses, or cards.']
+  ROW 6: ['N-O6', 'See the status of payments related to an application.']
+  ROW 7: ['N-O7', 'Track their own workload; department heads reassign work and see summaries.']
+
+--- TABLE 11 ---
+  ROW 0: ['ID', 'Need']
+  ROW 1: ['N-A1', 'Create and manage user accounts, roles, and offices.']
+  ROW 2: ['N-A2', 'Configure services, fees, and required document lists without changing code.']
+  ROW 3: ['N-A3', 'View an audit record of important actions.']
+  ROW 4: ['N-A4', 'See summary statistics about applications, payments, and processing.']
+  ROW 5: ['N-A5', 'Operate and maintain the system reliably, including backups.']
+  ROW 6: ['N-I1', 'Receive clear documentation for deployment, support, and recovery (IT support, proposed).']
+  ROW 7: ['N-F1', 'View payment records and the status of tax payments, simulated in the prototype (Finance or Revenue Office, proposed).']
+
+--- TABLE 12 ---
+  ROW 0: ['ID', 'Need']
+  ROW 1: ['N-M1', 'Consistent and transparent service delivery.']
+  ROW 2: ['N-M2', 'Overview reports for monitoring service performance.']
+  ROW 3: ['N-M3', 'A system that can later be extended with new services and real integrations.']
+
+--- TABLE 13 ---
+  ROW 0: ['Priority', 'Needs']
+  ROW 1: ['Must have', 'N-C1 to N-C9, N-C12, N-O1 to N-O5, N-A1 to N-A3']
+  ROW 2: ['Should have', 'N-C10, N-C11, N-O6, N-O7, N-A4, N-A5, N-F1']
+  ROW 3: ['Could have', 'N-M2 and extended reporting, N-I1']
+  ROW 4: ['Later (future development)', 'Real banking and agency integration, additional languages, advanced analytics']
+
+--- TABLE 14 ---
+  ROW 0: ['Module', 'First service', 'High-level intended operation in the prototype', 'Reason for selection (team view)']
+  ROW 1: ['1. Business Registration and Licensing', 'New Business Registration', 'An applicant submits business details and sample documents; an officer reviews and approves or rejects; an approved application creates a sample business record.', 'Clear start-to-end flow, basis for later licensing services']
+  ROW 2: ['2. Land and Property Services', 'Land Information Request', 'A user requests information about a sample land record; an officer prepares a response.', 'Simpler than ownership transfer; no change to records']
+  ROW 3: ['3. Employment and Job Seeker Services', 'Job Seeker Registration', 'A citizen registers a job seeker profile; an officer reviews and approves it.', 'Basis for card issuance and renewal']
+  ROW 4: ['4. Document and Certificate Services', 'Certificate Request', 'A user requests a certificate type; an officer reviews and issues a sample certificate with a reference code.', 'Shows document output and verification']
+
+--- TABLE 15 ---
+  ROW 0: ['Module', 'Services of the proposed system', 'First prototype service (proposed)']
+  ROW 1: ['1. Business Registration and Licensing', 'New business registration, business license application, renewal, amendment', 'New Business Registration']
+  ROW 2: ['2. Land and Property Services', 'Land registration, ownership transfer, land information requests, property document requests', 'Land Information Request']
+  ROW 3: ['3. Employment and Job Seeker Services', 'Job seeker registration, card issuance, card renewal, employment information management', 'Job Seeker Registration']
+  ROW 4: ['4. Document and Certificate Services', 'Certificate requests, document verification, replacement of lost documents, application tracking', 'Certificate Request']
+
+--- TABLE 16 ---
+  ROW 0: ['External entity', 'Relationship', 'Treatment in this project']
+  ROW 1: ['Citizens, business owners, job seekers', 'Use the platform', 'Test users of the prototype']
+  ROW 2: ['Government officers', 'Use the platform', 'Test users of the prototype']
+  ROW 3: ['System administrators', 'Use the platform', 'Test users of the prototype']
+  ROW 4: ['Banks and payment providers', 'Would process real payments', 'Simulated payment service']
+  ROW 5: ['Identity, land, business, and tax authorities', 'Would provide or receive records', 'Simulated or manually entered sample data']
+  ROW 6: ['Email or SMS provider', 'Would send messages', 'Simulated message log; email optional']
+
+--- TABLE 17 ---
+  ROW 0: ['ID', 'Assumption', 'How to confirm']
+  ROW 1: ['A-1', 'The city administration has, or could have, technical staff able to operate a web application.', 'Consult the administration, IT support, or instructor']
+  ROW 2: ['A-2', 'Influence and interest levels of stakeholders are reasonable planning estimates.', 'Validate through stakeholder interviews']
+  ROW 3: ['A-3', 'The first prototype services proposed in Section 8.7 are suitable and will be approved by the instructor.', 'Instructor approval']
+  ROW 4: ['A-4', 'Only sample or dummy data will be used in the prototype.', 'Confirm with the instructor']
+  ROW 5: ['A-5', 'Service fees, required documents, and approval steps shown in the prototype are sample values, not official ones.', 'Replace with official values if available']
+  ROW 6: ['A-6', 'Citizens have access to a device with a web browser and an internet connection.', 'Validate through the questionnaire']
+  ROW 7: ['A-7', 'English is used as the interface language of the prototype.', 'Confirm the language requirement']
+  ROW 8: ['A-8', 'The tax inquiry feature uses seeded sample tax records, not real tax data.', 'Confirm with the instructor']
+  ROW 9: ['A-9', 'A simulated payment is acceptable as evidence of the payment workflow for academic evaluation.', 'Confirm with the instructor']
+  ROW 10: ['A-10', 'The team has, or can acquire, the skills needed for the selected technology.', 'Team skills check']
+  ROW 11: ['A-11', 'The indicative sample sizes in Section 6 are suitable for a student project.', 'Confirm with the instructor']
+  ROW 12: ['A-12', 'The proposed offices in Section 5.2.1 are working labels; official names and responsibilities may differ.', 'Verify with official sources [V-7]']
+  ROW 13: ['A-13', 'IEEE citation style is used unless the university specifies another style.', 'Confirm with the instructor [V-8]']
+  ROW 14: ['A-14', 'The ConOps is high-level and may change after validation and in Phase 2.', 'Review in Phase 2']
+
+--- TABLE 18 ---
+  ROW 0: ['ID', 'Item to verify', 'Status']
+  ROW 1: ['V-1', 'Actual problems of current service delivery in Adama.', 'Not started (Section 6)']
+  ROW 2: ['V-2', 'Real needs and priorities of each stakeholder group.', 'Not started (Section 6)']
+  ROW 3: ['V-3', 'Data protection, e-service, and digital signature rules that apply in Ethiopia.', 'Not started']
+  ROW 4: ['V-4', 'Official procedures, required documents, and fees of each selected service.', 'Not started']
+  ROW 5: ['V-5', 'Whether the existing Adama E-Service Platform may be reviewed or demonstrated for reference.', 'Not started']
+  ROW 6: ['V-6', 'Project dates and deliverable schedule.', 'Not started']
+  ROW 7: ['V-7', 'Official names and responsibilities of the proposed offices.', 'Not started']
+  ROW 8: ['V-8', 'Report template, numbering, and citation style required by the instructor or university.', 'Not started']
+  ROW 9: ['V-9', 'Permission and ethical conditions for interviews and questionnaires.', 'Not started']
+
+--- TABLE 19 ---
+  ROW 0: ['Type', 'Constraint']
+  ROW 1: ['Time', 'The project must be completed within the academic period and deliverables schedule. [V-6]']
+  ROW 2: ['Resources', 'The project is carried out by students, with limited team size and budget.']
+  ROW 3: ['Methodology', 'The Systems Engineering life cycle defined by the university guidelines must be followed.']
+  ROW 4: ['Technology', 'Open-source or freely available tools are preferred, given the budget.']
+  ROW 5: ['Scope', 'A working prototype only, with at least one complete service per module.']
+  ROW 6: ['Integration', 'External government and banking integrations cannot be real.']
+  ROW 7: ['Data', 'No real personal or official data may be used. [A-4]']
+  ROW 8: ['Information access', 'Official procedures, statistics, and office contacts may not be available to students.']
+
+--- TABLE 20 ---
+  ROW 0: ['Type', 'Constraint']
+  ROW 1: ['Architecture', 'A modular monolith, as decided (D4).']
+  ROW 2: ['Platform', 'A web application accessible through standard browsers.']
+  ROW 3: ['Security', 'Secure authentication and role-based access must be included.']
+  ROW 4: ['Payments', 'Simulated only (D3).']
+  ROW 5: ['Usability', 'The system must be easy to use for non-technical users.']
+  ROW 6: ['Maintainability', 'Services should be added through configuration and modules, not redesign.']
+
+--- TABLE 21 ---
+  ROW 0: ['Risk', 'Possible effect', 'Preliminary response']
+  ROW 1: ['Scope grows too large', 'Prototype not completed', 'Fix the scope to one complete service per module first']
+  ROW 2: ['Official procedure information unavailable', 'Service logic is inaccurate', 'Use clearly labelled sample values']
+  ROW 3: ['Stakeholders unavailable for interviews', 'Needs not validated', 'Use instructor guidance, public information, and observation; state the limitation']
+  ROW 4: ['Permission for validation not granted', 'Validation plan cannot be carried out', 'Use an alternative method and record the limitation']
+  ROW 5: ['Team skill gaps', 'Delays', 'Choose a familiar technology stack']
+  ROW 6: ['Security weaknesses', 'Data exposure', 'Apply basic secure design and testing']
+  ROW 7: ['Unrealistic expectations of the prototype', 'Misunderstanding of results', 'State limitations clearly in the report']

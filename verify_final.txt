@@ -1,0 +1,10 @@
+Non-empty paragraphs: 501
+Tables: 58
+TOC instr occurrences: 1
+PAGEREF instr occurrences: 50
+bookmarkStart occurrences: 73
+Double-numbering paragraphs (0 expected): 0
+Finance-role inconsistency strings (0 expected): 0
+Job-seeker sample profile PDF mentions: 5
+Double-submit CSRF mentions: 5
+References pending-confirmation note: 1

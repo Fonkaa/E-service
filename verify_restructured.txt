@@ -1,0 +1,179 @@
+Non-empty paragraphs: 526
+Tables: 58
+Heading 1: 39
+Figure captions: 36
+
+HEADING 1:
+  1. Introduction
+  2. Project Purpose and Scope
+  3. Systems Engineering Life Cycle Framework
+  3.3 Phase 1: Stakeholder Identification and Analysis
+  3.4 Phase 1: Proposed Stakeholder Validation Plan
+  3.5 Phase 1: Stakeholder Needs
+  3.6 Phase 1: Concept of Operations (High-Level)
+  3.7 Phase 1: Assumptions and Items to Verify
+  3.8 Phase 1: Constraints and Risks
+  3.9 Phase 2: Introduction to Requirements Engineering
+  3.10 Phase 2: System Requirements
+  3.11 Phase 2: Use Case Analysis
+  3.12 Phase 2: Requirements Prioritization, Traceability, and V&V
+  3.13 Phase 3: Introduction to Conceptual Design
+  3.14 Phase 3: Design Objectives and Alternative Concepts
+  3.15 Phase 3: Selected System Concept and Architecture
+  3.16 Phase 4: Introduction to Preliminary Design
+  3.17 Phase 4: Component and Module Architecture
+  3.18 Phase 4: Database Design
+  3.19 Phase 4: API and Security Design
+  3.20 Phase 4: User Interface Design
+  3.21 Phase 4: Testing Design
+  3.22 Phase 5: Introduction
+  3.23 Phase 5: Finalized Component Designs
+  3.24 Phase 5: Implementation Plan
+  3.25 Phase 6: Prototype Overview
+  3.26 Phase 6: Planned Prototype Structure
+  3.27 Phase 6: Planned Prototype Functionality
+  3.28 Phase 6: Implementation Evidence Placeholder
+  4. Integration, Testing, and Evaluation
+  5. Operation, Support, and FRACAS
+  6. Retirement and Evolution Planning
+  7. Systems Engineering Management
+  8. Conclusion
+  References
+  Appendix A: Complete Functional Requirements Catalogue
+  Appendix B: Prisma Database Schema
+  Appendix C: API Endpoint Catalogue
+  Appendix D: Test Case Catalogue
+
+TABLE CAPTIONS:
+  Table 1. Approved project decisions (D1–D12)
+  Table 2. Problem areas (hypotheses to be validated)
+  Table 3. Specific objectives
+  Table 4. Proposed stakeholder offices (to be verified)
+  Table 5. Stakeholder analysis (working estimates)
+  Table 6. Stakeholder concerns
+  Table 7. Proposed validation activities
+  Table 8. Stakeholder needs register (N-C1 to N-M3)
+  Table 9. Assumptions register (A-1 to A-14)
+  Table 10. Items requiring verification (V-1 to V-9)
+  Table 11. Project and system constraints
+  Table 12. Preliminary risks
+  Table 13. Functional requirements — Authentication, Catalogue, and Application Management
+  Table 14. Functional requirements — Four service modules
+  Table 15. Functional requirements — Document upload and management
+  Table 16. Functional requirements — Payment, notifications, and dashboards
+  Table 17. Functional requirements — Document generation and verification
+  Table 18. Non-functional requirements
+  Table 19. Interface requirements
+  Table 20. Data entities and requirements
+  Table 21. Application status transitions
+  Table 22. MoSCoW prioritization of system requirements
+  Table 23. Requirements traceability matrix (D1–D12 and N-C1 to N-M3)
+  Table 24. Verification and validation plan
+  Table 25. Requirements risks and open issues
+  Table 26. Design objectives and evaluation criteria
+  Table 27. Weighted alternative evaluation matrix
+  Table 28. Subsystem identification and responsibilities
+  Table 29. Preliminary design — component responsibilities summary
+  Table 30. API endpoint groups summary
+  Table 31. Security controls design
+  Table 32. Phase 5 and Phase 6 open items
+  Table 33. Integration and testing summary
+  Table 34. FRACAS event categories
+  Table 35. Evolution roadmap
+  Table 36. Systems Engineering management plan
+  Table 1. Approved project decisions (D1–D12)
+  Table 2. Problem areas (hypotheses to be validated)
+  Table 3. Specific objectives
+  Table 4. Proposed stakeholder offices (to be verified)
+  Table 5 presents a working estimate of stakeholder influence and interest, used for planning engagement. The placement of each stakeholder on the influence-interest grid (Figure 1) follows these estimates.
+  Table 5. Stakeholder analysis (working estimates)
+  Table 6. Stakeholder concerns
+  Table 7. Proposed validation activities
+  Table 8. Stakeholder needs register (N-C1 to N-M3)
+  Table 9. Assumptions register (A-1 to A-14)
+  Table 10. Items requiring verification (V-1 to V-9)
+  Table 11. Project and system constraints
+  Table 12. Preliminary risks
+  Table 13. Functional requirements — Authentication, Service Catalogue, and Application Management
+  Table 14. Functional requirements — Four service modules
+  Table 15. Functional requirements — Document upload and management
+  Table 16. Functional requirements — Payment, notifications, and dashboards
+  Table 17. Functional requirements — Document generation and verification
+  Table 18. Non-functional requirements
+  Table 19. Interface requirements (summary)
+  Table 20. Data entities and requirements (summary)
+  Table 21. Application status transitions
+  Table 22. MoSCoW prioritization of system requirements
+  Table 23. Requirements traceability matrix (D1–D12 and N-C1 to N-M3)
+  Table 24. Verification and validation plan
+  Table 25. Requirements risks and open issues
+  Table 26. Design objectives and evaluation criteria
+  Table 27. Subsystem identification and responsibilities (summary)
+  Table 28. Preliminary design — component responsibilities summary
+  Table 29. API endpoint groups summary
+  Table 30. Security controls design
+  Table 31. Phase 5 and Phase 6 open items
+  Table 32. Integration and testing summary
+  Table 33. FRACAS event categories
+  Table 34. Evolution roadmap
+  Table 35. Systems Engineering management plan
+  Table A1. Authentication and account management (SYS-FR-001 to 009)
+  Table A2. Service catalogue (SYS-FR-010 to 013)
+  Table A3. Application management (SYS-FR-014 to 026)
+  Table A4. Business Registration and Licensing module (SYS-FR-027 to 031)
+  Table A5. Land and Property Services module (SYS-FR-032 to 036)
+  Table A6. Employment and Job Seeker Services module (SYS-FR-037 to 041)
+  Table A7. Document and Certificate Services module (SYS-FR-042 to 045)
+  Table A8. Document upload and management (SYS-FR-046 to 050)
+  Table A9. Simulated payment and tax (SYS-FR-051 to 057)
+  Table A10. Notifications (SYS-FR-058 to 061)
+  Table A11. Officer dashboard (SYS-FR-062 to 065)
+  Table A12. Administrator dashboard (SYS-FR-066 to 071)
+  Table A13. Document generation and verification (SYS-FR-072 to 074)
+  Table B1. Prisma model definitions — platform entities
+  Table B2. Prisma model definitions — application-related entities
+  Table B3. Prisma model definitions — module output entities
+  Table C1. Authentication endpoints (/api/auth)
+  Table C2. Service catalogue and applications (/api/services, /api/applications)
+  Table C3. Payments, tax, notifications, verification, and documents
+  Table C4. Administration endpoints (/api/admin)
+  Table D1. Unit and integration test cases
+  Table D2. System-level and usability test cases (manual)
+
+FIGURE CAPTIONS:
+  Figure 1. Stakeholder Influence and Interest Grid (working estimates)
+  Figure 2. Operational Context Diagram
+  Figure 3. System Use Case Diagram
+  Figure 4. Application State-Transition Diagram
+  Figure 5. Application Workflow Activity Diagram (swimlane)
+  Figure 6. High-Level System Architecture
+  Figure 7. Three Alternative System Concepts (comparison)
+  Figure 8. Subsystem Decomposition Diagram
+  Figure 9. Conceptual Entity-Relationship Diagram
+  Figure 10. Role-Based Interaction Model
+  Figure 11. Conceptual Interface and Integration Diagram
+  Figure 12. Detailed Database Entity-Relationship Diagram (Appendix B)
+  Figure 13. Security Middleware Chain
+  Figure 14. User Interface Wireframe Layouts
+  Figure 15. Testing Strategy — Test Pyramid
+  Figure 1. Stakeholder Influence and Interest Grid (working estimates)
+  Figure 2. Operational Context Diagram (simulated external systems shown dashed)
+  Figure 3. System Use Case Diagram
+  Figure 4. Application State-Transition Diagram
+  Figure 5. Application Workflow Activity Diagram (swimlane)
+  Figure 7. Three Alternative System Concepts (comparison)
+  Figure 6. High-Level System Architecture – Adama E-Gov Service Platform
+  Figure 8. Subsystem Decomposition Diagram
+  Figure 9. Conceptual Entity-Relationship Diagram
+  Figure 10 shows the role-based interaction model. Figure 11 shows the conceptual interface and integration diagram.
+  Figure 10. Role-Based Interaction Model
+  Figure 11. Conceptual Interface and Integration Diagram
+  Figure 12 shows the detailed database ERD (also reproduced in full in Appendix B).
+  Figure 12. Detailed Database Entity-Relationship Diagram (Prisma Schema)
+  Figure 13 shows the security middleware chain. Every request passes through helmet, cors, express-rate-limit (on auth routes), express-session (session validation), CSRF check (on state-changing routes), authentication guard (is logged in?), role guard (correct role?), and Zod validator (valid input?) before reaching the route handler.
+  Figure 13. Security Middleware Chain (Request Processing Order)
+  Figure 14 shows wireframe layouts for all three dashboard types. All UI is styled with Tailwind CSS. Final visual design and styling are implemented during Phase 6.
+  Figure 14. User Interface Wireframe Layouts (Citizen Portal, Officer Dashboard, Admin Dashboard)
+  Figure 15 shows the testing strategy. The testing pyramid shows the target distribution: approximately 60% unit tests (Vitest), 30% integration tests (Vitest + Supertest), and 10% system-level and E2E tests (manual walk-through). All testing activities are planned and not yet executed.
+  Figure 15. Testing Strategy — Test Pyramid
+  Figure B1. Database Entity-Relationship Diagram (Prisma Schema)

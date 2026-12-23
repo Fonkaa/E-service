@@ -1,0 +1,58 @@
+{
+  "devReady": true,
+  "routes": {
+    "/": {
+      "status": 200,
+      "spaShell": true
+    },
+    "/about": {
+      "status": 200,
+      "spaShell": true
+    },
+    "/services": {
+      "status": 200,
+      "spaShell": true
+    },
+    "/verify": {
+      "status": 200,
+      "spaShell": true
+    },
+    "/login": {
+      "status": 200,
+      "spaShell": true
+    },
+    "/register": {
+      "status": 200,
+      "spaShell": true
+    }
+  },
+  "modules": {
+    "/src/App.jsx": 200,
+    "/src/main.jsx": 200,
+    "/src/components/Layout.jsx": 200,
+    "/src/components/ProtectedRoute.jsx": 200,
+    "/src/components/StatusBadge.jsx": 200,
+    "/src/context/AuthContext.jsx": 200,
+    "/src/lib/api.js": 200,
+    "/src/lib/status.js": 200,
+    "/src/pages/public/HomePage.jsx": 200,
+    "/src/pages/public/AboutPage.jsx": 200,
+    "/src/pages/public/ServicesPage.jsx": 200,
+    "/src/pages/public/ServiceDetailPage.jsx": 200,
+    "/src/pages/public/LoginPage.jsx": 200,
+    "/src/pages/public/RegisterPage.jsx": 200,
+    "/src/pages/public/VerifyPage.jsx": 200,
+    "/src/pages/citizen/CitizenHome.jsx": 200,
+    "/src/pages/officer/OfficerHome.jsx": 200,
+    "/src/pages/department/DepartmentHome.jsx": 200,
+    "/src/pages/admin/AdminHome.jsx": 200
+  },
+  "apiProxy": {
+    "status": 200,
+    "body": {
+      "ok": true,
+      "service": "Adama E-Government Service Platform API",
+      "mode": "academic-prototype"
+    }
+  }
+}

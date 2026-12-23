@@ -1,0 +1,149 @@
+{
+  "health": {
+    "ok": true,
+    "service": "Adama E-Government Service Platform API",
+    "mode": "academic-prototype"
+  },
+  "counts": {
+    "users": 11,
+    "departments": 4,
+    "services": 14,
+    "priorityServices": 4,
+    "landParcels": 3,
+    "taxObligations": 2,
+    "applications": 0,
+    "payments": 0,
+    "notifications": 0,
+    "auditLogs": 0,
+    "issuedDocuments": 0,
+    "businessRecords": 0,
+    "jobSeekerProfiles": 0,
+    "statusHistory": 0,
+    "applicationDocuments": 0
+  },
+  "usersByRole": [
+    {
+      "_count": {
+        "_all": 4
+      },
+      "role": "DEPARTMENT_HEAD"
+    },
+    {
+      "_count": {
+        "_all": 4
+      },
+      "role": "OFFICER"
+    },
+    {
+      "_count": {
+        "_all": 1
+      },
+      "role": "ADMIN"
+    },
+    {
+      "_count": {
+        "_all": 2
+      },
+      "role": "CITIZEN"
+    }
+  ],
+  "servicesByModule": [
+    {
+      "_count": {
+        "_all": 2
+      },
+      "moduleCode": "DOCUMENT"
+    },
+    {
+      "_count": {
+        "_all": 4
+      },
+      "moduleCode": "BUSINESS"
+    },
+    {
+      "_count": {
+        "_all": 4
+      },
+      "moduleCode": "EMPLOYMENT"
+    },
+    {
+      "_count": {
+        "_all": 4
+      },
+      "moduleCode": "LAND"
+    }
+  ],
+  "priorityServiceCodes": [
+    "NEW_BUSINESS_REGISTRATION",
+    "LAND_INFORMATION_REQUEST",
+    "JOB_SEEKER_REGISTRATION",
+    "CERTIFICATE_REQUEST"
+  ],
+  "landParcelIds": [
+    "ADM-PARCEL-001",
+    "ADM-PARCEL-002",
+    "ADM-PARCEL-003"
+  ],
+  "departmentNames": [
+    "Business Registration and Licensing Office",
+    "Document and Certificate Issuing Office",
+    "Employment and Job Seeker Services Office",
+    "Land Administration Office"
+  ],
+  "citizenLogin": {
+    "status": 200,
+    "user": {
+      "id": "cmxuh1p2e000xvmls6wqu86qo",
+      "fullName": "Sample Citizen",
+      "email": "citizen@adama-egov.local",
+      "phone": "+251900000002",
+      "role": "CITIZEN",
+      "accountStatus": "ACTIVE",
+      "departmentId": null,
+      "department": null,
+      "createdAt": "2026-12-19T13:47:25.094Z"
+    },
+    "sessionCookie": "session cookie set (connect.sid)"
+  },
+  "officerLogin": {
+    "status": 200,
+    "user": {
+      "id": "cmxuh1ppc0010vmls5mddnkg2",
+      "fullName": "Business Office Officer",
+      "email": "officer.business@adama-egov.local",
+      "phone": "+251900000011",
+      "role": "OFFICER",
+      "accountStatus": "ACTIVE",
+      "departmentId": "cmxuh1jsv0000vmlsxl76fzby",
+      "department": {
+        "id": "cmxuh1jsv0000vmlsxl76fzby",
+        "name": "Business Registration and Licensing Office",
+        "code": "BUSINESS_OFFICE",
+        "moduleCode": "BUSINESS"
+      },
+      "createdAt": "2026-12-19T13:47:25.920Z"
+    },
+    "sessionCookie": "session cookie set (connect.sid)"
+  },
+  "sessionMe": {
+    "status": 200,
+    "role": "CITIZEN"
+  },
+  "catalogue": {
+    "status": 200,
+    "count": 14,
+    "modules": [
+      "BUSINESS",
+      "LAND",
+      "EMPLOYMENT",
+      "DOCUMENT"
+    ],
+    "priority": [
+      "NEW_BUSINESS_REGISTRATION",
+      "LAND_INFORMATION_REQUEST",
+      "JOB_SEEKER_REGISTRATION",
+      "CERTIFICATE_REQUEST"
+    ],
+    "noticePresent": true
+  }
+}

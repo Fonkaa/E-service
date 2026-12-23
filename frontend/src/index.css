@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "IBM Plex Sans", "Source Sans 3", sans-serif;
+  --color-brand-950: #0b1f33;
+  --color-brand-900: #12324f;
+  --color-brand-800: #1a4568;
+  --color-brand-700: #215a84;
+  --color-brand-600: #2a6f9e;
+  --color-brand-500: #3b86b5;
+  --color-accent-600: #0f7a5a;
+  --color-accent-500: #12966d;
+  --color-sand-50: #f5f7f9;
+  --color-sand-100: #e8eef3;
+  --color-warn-600: #b45309;
+  --color-danger-600: #b91c1c;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: #15202b;
+  background:
+    radial-gradient(circle at top left, rgba(59, 134, 181, 0.12), transparent 32%),
+    linear-gradient(180deg, #f7fafc 0%, #eef3f7 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-surface {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(18, 50, 79, 0.08);
+  box-shadow: 0 10px 30px rgba(11, 31, 51, 0.06);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}

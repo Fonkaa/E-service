@@ -1,0 +1,6 @@
+
+> adama-egov-backend@1.0.0 start
+> node src/server.js
+
+Adama E-Gov API listening on http://localhost:4000
+Academic prototype — sample data and simulated payments only.

@@ -1,0 +1,11 @@
+
+> adama-egov-backend@1.0.0 db:seed
+> node prisma/seed.js
+
+Seeding Adama E-Gov prototype sample data...
+Seed complete.
+Demo accounts (sample only):
+  admin@adama-egov.local / Admin123!
+  citizen@adama-egov.local / Citizen123!
+  officer.business@adama-egov.local / Officer123!
+  head.business@adama-egov.local / Officer123!

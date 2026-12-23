@@ -1,0 +1,297 @@
+=== DOCUMENT STATISTICS ===
+Total paragraphs (non-empty): 547
+Total tables: 73
+Heading 1 count: 48
+Heading 2 count: 66
+Heading 3 count: 13
+
+=== HEADING 1 LIST ===
+  1. 1. Introduction
+  2. 2. Problem Definition
+  3. 3. Project Purpose
+  4. 4. Objectives
+  5. 5. Stakeholder Identification and Analysis
+  6. 6. Proposed Stakeholder Validation Plan
+  7. 7. Stakeholder Needs
+  8. 8. Concept of Operations (High-Level)
+  9. 9. System Scope and Boundaries
+  10. 10. Assumptions and Items to Verify
+  11. 11. Constraints and Risks
+  12. 12. Phase 1 Summary and Link to the Next Phase
+  13. 13. Introduction to Requirements Engineering
+  14. 14. Stakeholder Requirements
+  15. 15. System Requirements
+  16. 16. Interface Requirements
+  17. 17. Data Requirements
+  18. 18. Use Case Analysis
+  19. 19. Application Workflow and State Model
+  20. 20. Requirements Prioritization (MoSCoW)
+  21. 21. Requirements Traceability Matrix (Corrected — Complete D1–D12)
+  22. 22. Verification and Validation Plan
+  23. 23. Requirements Risks, Constraints, and Open Issues
+  24. 24. Phase 2 Summary and Outputs
+  25. 25. Introduction to Conceptual Design
+  26. 26. Design Objectives and Design Criteria
+  27. 27. Development of Alternative System Concepts
+  28. 28. Evaluation and Selection of the Preferred Concept
+  29. 29. Selected System Concept
+  30. 30. High-Level System Architecture
+  31. 31. Subsystem Identification and Responsibilities
+  32. 32. Conceptual Data Design
+  33. 33. Conceptual Application Workflow
+  34. 34. Conceptual User Interaction and Use of the System
+  35. 35. Conceptual Interface and Integration Design
+  36. 36. Conceptual Design Trade-Offs and Risk Considerations
+  37. 37. Phase 3 Summary and Outputs
+  38. 38. Introduction to Preliminary Design
+  39. 39. Detailed System Architecture
+  40. 40. Component and Module Design
+  41. 41. Detailed Database Design and Prisma Schema
+  42. 42. API and Interface Specifications
+  43. 43. Detailed Security Design
+  44. 44. User Interface Design and Wireframes
+  45. 45. Detailed Application Workflow Design
+  46. 46. Testing Design and Verification Preparation
+  47. 47. Phase 4 Summary and Outputs
+  48. References
+
+=== HEADING 2 LIST ===
+  - 1.1 Background
+  - 1.2 Project Context
+  - 1.3 Approved Decisions
+  - 1.4 Report Conventions
+  - 2.1 Problem Statement
+  - 2.2 Problem Areas
+  - 2.3 Root-Cause View
+  - 4.1 General Objective
+  - 4.2 Specific Objectives
+  - 5.1 Stakeholder Identification
+  - 5.2 Proposed Stakeholder Offices
+  - 5.3 Stakeholder Analysis
+  - 5.4 Influence and Interest Grid
+  - 5.5 Stakeholder Concerns and Risks
+  - 6.1 Proposed Participant Groups and Methods
+  - 6.2 Validation Status Register
+  - 7.1 Citizens, Business Owners, and Job Seekers
+  - 7.2 Government Officers and Department Heads
+  - 7.3 Administrators, IT Support, and Finance or Revenue Office
+  - 7.4 City Administration Management
+  - 7.5 Preliminary Prioritization
+  - 8.1 Operational Overview
+  - 8.2 Proposed First Prototype Services
+  - 9.1 In Scope
+  - 9.2 Out of Scope (for the prototype)
+  - 9.3 External Interfaces
+  - 14.1 Citizens and Business Owners
+  - 14.2 Job Seekers
+  - 14.3 Government Officers
+  - 14.4 Department Heads
+  - 14.5 System Administrators
+  - 14.6 IT Support
+  - 14.7 Finance or Revenue Office
+  - 14.8 City Administration Management
+  - 15.1 Functional Requirements
+  - 15.2 Non-Functional Requirements
+  - 27.1 Alternative 1: Independent Departmental Systems
+  - 27.2 Alternative 2: Centralized Tightly Coupled Monolith
+  - 27.3 Alternative 3: Centralized Modular Monolith Platform (Proposed)
+  - 30.1 Presentation Layer
+  - 30.2 Application and Business Logic Layer
+  - 30.3 Four Service Modules
+  - 30.4 Data Layer
+  - 30.5 Simulated External Services
+  - 34.1 Citizen, Business Owner, and Job Seeker
+  - 34.2 Government Officer
+  - 34.3 Department Head
+  - 34.4 System Administrator
+  - 36.1 Trade-Off Analysis
+  - 36.2 Design Risk Register
+  - 39.1 Frontend Architecture
+  - 39.2 Backend Architecture
+  - 39.3 Database Connection
+  - 40.1 Shared Application Processing Engine
+  - 40.2 Module-Specific Service Design
+  - 40.3 Reference Number Generation
+  - 41.1 Prisma Model Definitions
+  - 41.2 Database Seeding
+  - 44.1 Citizen Portal
+  - 44.2 Officer Dashboard
+  - 44.3 Administrator Dashboard
+  - 45.1 Happy Path: Application Submission to Completion
+  - 45.2 Correction Flow
+  - 46.1 Testing Tools
+  - 46.2 Test Case Specifications
+  - 46.3 Verification Coverage Summary
+
+=== TABLE CAPTIONS ===
+  Table 1. Approved project decisions
+  Table 2. Possible problem areas (hypotheses)
+  Table 3. Specific objectives
+  Table 4. Proposed stakeholder offices (to be verified)
+  Table 5. Stakeholder analysis (working estimates)
+  Table 6. Possible stakeholder concerns
+  Table 7. Proposed validation activities by participant group
+  Table 8. Validation status register
+  Table 9. Needs of citizens, business owners, and job seekers
+  Table 10. Needs of officers and department heads
+  Table 11. Needs of administrators, IT support, and finance or revenue staff
+  Table 12. Needs of city administration management
+  Table 13. Preliminary needs prioritization
+  Table 14. Proposed first prototype services
+  Table 15. Modules, full service list, and first prototype services
+  Table 16. External entities and their treatment
+  Table 17. Assumptions
+  Table 18. Items requiring verification
+  Table 19. Project constraints
+  Table 20. System constraints
+  Table 21. Preliminary risks
+  Table 22. Functional requirements – Authentication and accounts
+  Table 23. Functional requirements – Service catalogue
+  Table 24. Functional requirements – Application management
+  Table 25. Functional requirements – Business module
+  Table 26. Functional requirements – Land module
+  Table 27. Functional requirements – Employment module
+  Table 28. Functional requirements – Document and Certificate module
+  Table 29. Functional requirements – Document upload
+  Table 30. Functional requirements – Payment and tax
+  Table 31. Functional requirements – Notifications
+  Table 32. Functional requirements – Officer dashboard
+  Table 33. Functional requirements – Administrator dashboard
+  Table 34. Functional requirements – Document generation
+  Table 35. Non-functional requirements
+  Table 36. Interface requirements
+  Table 37. Data requirements
+  Table 38. Application status transitions, actors, and rules
+  Table 39. MoSCoW prioritization of system requirements (corrected)
+  Table 40. Requirements traceability matrix (corrected, complete D1–D12 coverage)
+  Table 41. Verification and validation plan by requirement group
+  Table 42. Requirements risks, constraints, and open issues
+  Table 43. Design objectives and evaluation criteria
+  Table 44. Alternative concepts comparison summary
+  Table 45. Weighted decision matrix
+  Table 46. Subsystem identification and responsibilities
+  Table 47. Conceptual data entities
+  Table 48. Design trade-off and risk register
+  Table 49. Detailed component responsibilities
+  Table 50. Prisma model definitions
+  Table 51. API endpoint specifications
+  Table 52. Security controls implementation table
+  Table 53. Test case specifications
+  Table 54. Phase 4 unresolved issues
+  Table 1. Approved project decisions
+  Table 2. Possible problem areas (hypotheses)
+  Table 3. Specific objectives
+  Table 4. Proposed stakeholder offices (to be verified)
+  Table 5. Stakeholder analysis (working estimates)
+  Table 6. Possible stakeholder concerns
+  Table 7. Proposed validation activities by participant group
+  Table 8. Validation status register (current status)
+  Table 9. Needs of citizens, business owners, and job seekers
+  Table 10. Needs of officers and department heads
+  Table 11. Needs of administrators, IT support, and finance or revenue staff
+  Table 12. Needs of city administration management
+  Table 13. Preliminary needs prioritization
+  Table 14. Proposed first prototype services
+  Table 15. Modules, full service list, and first prototype services
+  Table 16. External entities and their treatment
+  Table 17. Assumptions
+  Table 18. Items requiring verification
+  Table 19. Project constraints
+  Table 20. System constraints
+  Table 21. Preliminary risks
+  Table 22. Functional requirements – Authentication and accounts
+  Table 23. Functional requirements – Service catalogue
+  Table 24. Functional requirements – Application management
+  Table 25. Functional requirements – Business module
+  Table 26. Functional requirements – Land module
+  Table 27. Functional requirements – Employment module
+  Table 28. Functional requirements – Document and Certificate module
+  Table 29. Functional requirements – Document upload
+  Table 30. Functional requirements – Payment and tax
+  Table 31. Functional requirements – Notifications
+  Table 32. Functional requirements – Officer dashboard
+  Table 33. Functional requirements – Administrator dashboard
+  Table 34. Functional requirements – Document generation
+  Table 35. Non-functional requirements
+  Table 36. Interface requirements
+  Table 37. Data requirements (conceptual entities)
+  Table 38. Application status transitions, actors, and rules
+  Table 39. MoSCoW prioritization of system requirements (corrected)
+  Table 40. Requirements traceability matrix (corrected, complete D1–D12 coverage)
+  Table 41. Verification and validation plan by requirement group
+  Table 42. Requirements risks, constraints, and open issues
+  Table 43. Design objectives and evaluation criteria
+  Table 44. Alternative concepts comparison summary
+  Table 45. Weighted decision matrix
+  Table 46. Subsystem identification and responsibilities
+  Table 47. Conceptual data entities (see Section 17 for full data requirements; Section 41 for Prisma schema)
+  Table 48. Design trade-off and risk register
+  Table 49. Detailed component responsibilities
+  Table 50. Prisma model definitions
+  Table 51. API endpoint specifications
+  Table 52. Security controls implementation table
+  Table 53. Test case specifications (representative sample)
+  Table 54. Phase 4 unresolved issues and open items
+
+=== FIRST 60 BODY PARAGRAPHS (first 80 chars) ===
+  ADAMA SCIENCE AND TECHNOLOGY UNIVERSITY
+  Department of Software Engineering
+  Introduction to Systems Engineering
+  PHASES 1, 2, 3 AND 4 — COMBINED MASTER REPORT
+  Design of a Centralized E-Government Service
+Platform for Adama City, Ethiopia
+  Instructor: [Name of Instructor to be added]
+  Date: December 2026
+  Document status: Draft 4.0 — Phase 4 continuation draft, pending formal academic
+  TABLE OF CONTENTS
+  PHASE 1: PROBLEM DEFINITION AND STAKEHOLDER ANALYSIS
+  1. Introduction
+  2. Problem Definition
+  3. Project Purpose
+  4. Objectives
+  5. Stakeholder Identification and Analysis
+  6. Proposed Stakeholder Validation Plan
+  7. Stakeholder Needs
+  8. Concept of Operations (High-Level)
+  9. System Scope and Boundaries
+  10. Assumptions and Items to Verify
+  11. Constraints and Risks
+  12. Phase 1 Summary and Link to the Next Phase
+  PHASE 2: REQUIREMENTS ENGINEERING
+  13. Introduction to Requirements Engineering
+  14. Stakeholder Requirements
+  15. System Requirements
+  16. Interface Requirements
+  17. Data Requirements
+  18. Use Case Analysis
+  19. Application Workflow and State Model
+  20. Requirements Prioritization (MoSCoW)
+  21. Requirements Traceability Matrix
+  22. Verification and Validation Plan
+  23. Requirements Risks, Constraints, and Open Issues
+  24. Phase 2 Summary and Outputs
+  PHASE 3: CONCEPTUAL DESIGN
+  25. Introduction to Conceptual Design
+  26. Design Objectives and Design Criteria
+  27. Development of Alternative System Concepts
+  28. Evaluation and Selection of the Preferred Concept
+  29. Selected System Concept
+  30. High-Level System Architecture
+  31. Subsystem Identification and Responsibilities
+  32. Conceptual Data Design
+  33. Conceptual Application Workflow
+  34. Conceptual User Interaction and Use of the System
+  35. Conceptual Interface and Integration Design
+  36. Conceptual Design Trade-Offs and Risk Considerations
+  37. Phase 3 Summary and Outputs
+  PHASE 4: PRELIMINARY DESIGN
+  38. Introduction to Preliminary Design
+  39. Detailed System Architecture
+  40. Component and Module Design
+  41. Detailed Database Design and Prisma Schema
+  42. API and Interface Specifications
+  43. Detailed Security Design
+  44. User Interface Design and Wireframes
+  45. Detailed Application Workflow Design
+  46. Testing Design and Verification Preparation
+  47. Phase 4 Summary and Outputs
