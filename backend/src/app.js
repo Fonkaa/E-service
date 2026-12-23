@@ -23,6 +23,12 @@ const PgSession = connectPgSimple(session);
 
 export function createApp() {
   const app = express();
+  const isProd = env.nodeEnv === 'production';
+
+  const allowedOrigins = String(env.frontendUrl || '')
+    .split(',')
+    .map((origin) => origin.trim().replace(/\/+$/, ''))
+    .filter(Boolean);
 
   app.set('trust proxy', 1);
   app.use(
@@ -32,7 +38,13 @@ export function createApp() {
   );
   app.use(
     cors({
-      origin: env.frontendUrl,
+      origin(origin, cb) {
+        // Allow server-to-server / health checks without an Origin header
+        if (!origin) return cb(null, true);
+        const normalizedOrigin = origin.replace(/\/+$/, '');
+        if (allowedOrigins.includes(normalizedOrigin)) return cb(null, true);
+        return cb(new Error(`Not allowed by CORS: ${origin}`));
+      },
       credentials: true,
     }),
   );
@@ -54,9 +66,9 @@ export function createApp() {
       saveUninitialized: false,
       cookie: {
         httpOnly: true,
-        // Vite proxies /api in development so the cookie is same-site.
-        sameSite: 'lax',
-        secure: env.nodeEnv === 'production',
+        // Cross-origin Vercel -> Render requires SameSite=None and Secure in production
+        sameSite: isProd ? 'none' : 'lax',
+        secure: isProd,
         maxAge: 1000 * 60 * 60 * 8,
       },
     }),
@@ -64,6 +76,14 @@ export function createApp() {
 
   app.use(ensureCsrfSecret);
   app.use(attachSessionUser);
+
+  app.get('/', (_req, res) => {
+    res.json({
+      ok: true,
+      service: 'Adama E-Government Service Platform API',
+      health: '/api/health',
+    });
+  });
 
   app.get('/api/health', (_req, res) => {
     res.json({
